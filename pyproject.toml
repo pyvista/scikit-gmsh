@@ -3,8 +3,8 @@ build-backend = 'setuptools.build_meta'
 requires = [
   'gmsh<4.15.3',
   'meshio<5.3.6',
-  'pyvista[all]<0.49.2',
-  'scooby<0.12.1',
+  'pyvista[all]<0.49.3',
+  'scooby<0.12.2',
   'setuptools<84.2.2',
   'shapely<2.2.1',
 ]
@@ -13,8 +13,8 @@ requires = [
 dependencies = [
   'gmsh<4.15.3',
   'meshio<5.3.6',
-  'pyvista[all]<0.49.2',
-  'scooby<0.12.1',
+  'pyvista[all]<0.49.3',
+  'scooby<0.12.2',
   'shapely<2.2.1',
 ]
 dynamic = ["readme", "version"]
@@ -23,30 +23,30 @@ requires-python = '>=3.13'
 
 [project.optional-dependencies]
 docs = [
-  'myst-parser==5.1.0',
+  'myst-parser==5.2.0',
   'pydata-sphinx-theme==0.15.4', # Do not upgrade, see https://github.com/pyvista/scikit-gmsh/pull/446
   'sphinx-book-theme==1.4.0',
   'sphinx-copybutton==0.5.2',
-  'sphinx-design==0.7.0',
+  'sphinx-design==0.8.0',
   'sphinx-gallery==0.22.1',
   'sphinx-toolbox==4.3.1',
   'sphinx==9.2.0',
 ]
-test = ['pytest==9.1.1']
+test = ['pytest==9.2.0']
 
 [dependency-groups]
 dev = [{ include-group = "docs" }, { include-group = "test" }]
 docs = [
-  "myst-parser==5.1.0",
+  "myst-parser==5.2.0",
   "pydata-sphinx-theme==0.15.4",
   "sphinx-book-theme==1.4.0",
   "sphinx-copybutton==0.5.2",
-  "sphinx-design==0.7.0",
+  "sphinx-design==0.8.0",
   "sphinx-gallery==0.22.1",
   "sphinx-toolbox==4.3.1",
   "sphinx==9.2.0",
 ]
-test = ["pytest==9.1.1"]
+test = ["pytest==9.2.0"]
 
 [tool.mypy]
 enable_error_code = ["ignore-without-code", "redundant-expr", "truthy-bool"]
